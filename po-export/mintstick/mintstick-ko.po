@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2023-11-27 14:33+0000\n"
-"PO-Revision-Date: 2022-11-02 07:50+0000\n"
-"Last-Translator: ChanUng Park <Unknown>\n"
+"PO-Revision-Date: 2026-12-12 15:20+0000\n"
+"Last-Translator: Park JungKyu <bagjunggyu@gmail.com>\n"
 "Language-Team: Korean <ko@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 11:55+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:45+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: lib/mintstick.py:312
 msgid "The USB stick was formatted successfully."
@@ -24,7 +24,7 @@ msgstr "USB 스틱이 성공적으로 포맷되었습니다."
 #: lib/mintstick.py:315
 #, python-format
 msgid "An error occured while creating a partition on %s."
-msgstr "%s에 파티션을 만드는 중 에러가 발생했습니다."
+msgstr "%s에 파티션을 만드는 중 오류가 생겼습니다."
 
 #: lib/mintstick.py:317 lib/mintstick.py:427
 msgid "Authentication Error."
@@ -32,7 +32,7 @@ msgstr "인증 오류."
 
 #: lib/mintstick.py:322 lib/mintstick.py:433
 msgid "An error occurred."
-msgstr "오류가 발생했습니다."
+msgstr "오류가 생겼습니다."
 
 #: lib/mintstick.py:420
 msgid "The image was successfully written."
@@ -44,11 +44,11 @@ msgstr "USB 스틱에 공간이 모자랍니다."
 
 #: lib/mintstick.py:425
 msgid "An error occured while copying the image."
-msgstr "이미지를 복사하는 동안 에러가 발생하였습니다."
+msgstr "이미지를 복사하는 동안 오류가 생겼습니다."
 
 #: lib/verify.py:54
 msgid "bytes"
-msgstr "바이트"
+msgstr "bytes"
 
 #: lib/verify.py:54
 msgid "KB"
@@ -93,7 +93,7 @@ msgstr "체크섬에 성공했습니다"
 #: lib/verify.py:209
 msgid ""
 "The checksum is correct but the authenticity of the sum was not verified."
-msgstr "체크섬에 성공했지만 진위 여부를 검증할 수 없습니다"
+msgstr "체크섬에 성공했지만 진위 여부를 검증할 수 없습니다."
 
 #: lib/verify.py:211
 msgid "Checksum mismatch"
@@ -130,7 +130,7 @@ msgstr "SHA256 체크섬 파일이 서명되지 않았습니다."
 #: lib/verify.py:273
 #, python-format
 msgid "Signed by: %s"
-msgstr "%s이(가) 서명함"
+msgstr "서명함: %s"
 
 #: lib/verify.py:287
 msgid "Unknown signature"
@@ -166,7 +166,7 @@ msgstr "이 ISO 이미지는 신뢰할 수 없는 서명으로 검증되었습�
 
 #: lib/verify.py:316
 msgid "An error occurred"
-msgstr "오류가 발생했습니다"
+msgstr "오류가 생겼습니다"
 
 #: lib/verify.py:327
 msgid "The SHA256 sum of the ISO image is incorrect."
@@ -286,7 +286,7 @@ msgstr "USB"
 
 #: share/mintstick/mintstick.ui.h:29
 msgid "ISO image:"
-msgstr "ISO 이미지"
+msgstr "ISO 이미지:"
 
 #: share/mintstick/mintstick.ui.h:30
 msgid "Select an image"

@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2023-11-27 14:33+0000\n"
-"PO-Revision-Date: 2025-10-28 14:08+0000\n"
+"PO-Revision-Date: 2026-12-08 21:39+0000\n"
 "Last-Translator: Moo <hazap@hotmail.com>\n"
 "Language-Team: Lithuanian <lt@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 11:56+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:45+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: lib/mintstick.py:312
 msgid "The USB stick was formatted successfully."
@@ -106,27 +106,27 @@ msgstr "Dar kartą atsisiųskite ISO atvaizdį. Jo kontrolinė suma nesutampa."
 
 #: lib/verify.py:223
 msgid "The sums file could not be downloaded. Check the URL."
-msgstr ""
+msgstr "Nepavyko atsisiųsti sumų failo. Patikrinkite URL adresą."
 
 #: lib/verify.py:232
 msgid "The gpg file could not be downloaded. Check the URL."
-msgstr ""
+msgstr "Nepavyko atsisiųsti GPG failo. Patikrinkite URL adresą."
 
 #: lib/verify.py:243
 msgid "The sums file could not be checked."
-msgstr ""
+msgstr "Nepavyko patikrinti sumų failo."
 
 #: lib/verify.py:250
 msgid "The gpg file could not be checked."
-msgstr ""
+msgstr "Nepavyko patikrinti GPG failo."
 
 #: lib/verify.py:260
 msgid "Integrity check failed"
-msgstr ""
+msgstr "Vientisumo patikrinimas patyrė nesėkmę"
 
 #: lib/verify.py:269
 msgid "The SHA256 sums file is not signed."
-msgstr ""
+msgstr "SHA256 sumų failas yra nepasirašytas."
 
 #: lib/verify.py:273
 #, python-format
@@ -171,11 +171,11 @@ msgstr "Įvyko klaida"
 
 #: lib/verify.py:327
 msgid "The SHA256 sum of the ISO image is incorrect."
-msgstr ""
+msgstr "ISO atvaizdžio SHA256 suma yra neteisinga."
 
 #: lib/verify.py:328
 msgid "The SHA256 sums file does not contain sums for this ISO image."
-msgstr ""
+msgstr "SHA256 sumų faile nėra šio ISO atvaizdžio sumų."
 
 #: generate_additional_files.py:22 generate_additional_files.py:34
 #: share/mintstick/mintstick.ui.h:38
@@ -208,11 +208,11 @@ msgstr "Formatuoti"
 #: generate_additional_files.py:86 share/mintstick/mintstick.ui.h:32
 #: share/mintstick/verify.ui.h:7
 msgid "Verify"
-msgstr ""
+msgstr "Tikrinti"
 
 #: generate_additional_files.py:86 share/mintstick/mintstick.ui.h:33
 msgid "Verify the authenticity and integrity of the image"
-msgstr ""
+msgstr "Tikrinti atvaizdžio autentiškumą ir vientisumą"
 
 #: generate_additional_files.py:115 generate_additional_files.py:144
 msgid ""
@@ -323,11 +323,11 @@ msgstr "ISO:"
 
 #: share/mintstick/verify.ui.h:2
 msgid "Volume:"
-msgstr ""
+msgstr "Tomas:"
 
 #: share/mintstick/verify.ui.h:3
 msgid "SHA256sum:"
-msgstr ""
+msgstr "SHA256 suma:"
 
 #: share/mintstick/verify.ui.h:4
 msgid "Size:"
@@ -335,23 +335,23 @@ msgstr "Dydis:"
 
 #: share/mintstick/verify.ui.h:5
 msgid "SHA256 sums file:"
-msgstr ""
+msgstr "SHA256 sumų failas:"
 
 #: share/mintstick/verify.ui.h:6
 msgid "GPG signed file:"
-msgstr ""
+msgstr "GPG pasirašytas failas:"
 
 #: share/mintstick/verify.ui.h:8
 msgid "URLs"
-msgstr ""
+msgstr "URL adresai"
 
 #: share/mintstick/verify.ui.h:9
 msgid "SHA256 sums file"
-msgstr ""
+msgstr "SHA256 sumų failas"
 
 #: share/mintstick/verify.ui.h:10
 msgid "GPG signed file"
-msgstr ""
+msgstr "GPG pasirašytas failas"
 
 #: share/mintstick/verify.ui.h:11
 msgid "Local files"
@@ -363,7 +363,7 @@ msgstr "SHA256 suma"
 
 #: share/mintstick/verify.ui.h:13
 msgid "Check"
-msgstr ""
+msgstr "Tikrinti"
 
 #: share/mintstick/verify.ui.h:14
 msgid "Checksum"
@@ -375,4 +375,4 @@ msgstr "Grįžti"
 
 #: share/mintstick/verify.ui.h:16
 msgid "ISO Verification"
-msgstr ""
+msgstr "ISO patikrinimas"

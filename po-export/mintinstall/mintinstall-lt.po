@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2025-07-28 13:01+0200\n"
-"PO-Revision-Date: 2025-10-28 14:23+0000\n"
+"PO-Revision-Date: 2026-12-03 16:09+0000\n"
 "Last-Translator: Moo <hazap@hotmail.com>\n"
 "Language-Team: Lithuanian <lt@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -16,8 +16,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2026-11-24 11:50+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:41+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: usr/lib/linuxmint/mintinstall/mintinstall.py:84
 #: usr/lib/linuxmint/mintinstall/mintinstall.py:86
@@ -99,7 +99,7 @@ msgstr "Programinės įrangos šaltiniai"
 
 #: usr/lib/linuxmint/mintinstall/mintinstall.py:888
 msgid "Preferences"
-msgstr ""
+msgstr "Nuostatos"
 
 #: usr/lib/linuxmint/mintinstall/mintinstall.py:903
 #: usr/lib/linuxmint/mintinstall/mintinstall.py:1899
@@ -109,17 +109,17 @@ msgstr "Apie"
 #: usr/lib/linuxmint/mintinstall/mintinstall.py:1363
 #: resources/mintinstall.glade.h:15
 msgid "Top Rated"
-msgstr ""
+msgstr "Geriausiai įvertintos"
 
 #: usr/lib/linuxmint/mintinstall/mintinstall.py:1411
 #: resources/mintinstall.glade.h:13
 msgid "Featured"
-msgstr ""
+msgstr "Siūlomos"
 
 #: usr/lib/linuxmint/mintinstall/mintinstall.py:1472
 #: resources/mintinstall.glade.h:14
 msgid "Categories"
-msgstr ""
+msgstr "Kategorijos"
 
 #: usr/lib/linuxmint/mintinstall/mintinstall.py:1549
 #, python-format
@@ -331,29 +331,30 @@ msgstr "Flatpak (%s)"
 #: usr/lib/linuxmint/mintinstall/mintinstall.py:2804
 #, python-format
 msgid "by %s"
-msgstr ""
+msgstr "pateikė %s"
 
 #: usr/lib/linuxmint/mintinstall/mintinstall.py:2806
 msgid "Unknown maintainer"
-msgstr ""
+msgstr "Nežinomas prižiūrėtojas"
 
 #: usr/lib/linuxmint/mintinstall/mintinstall.py:2830
 #: resources/mintinstall.glade.h:27
 msgid "Homepage"
-msgstr "Pradžia"
+msgstr "Internetinė svetainė"
 
 #: usr/lib/linuxmint/mintinstall/mintinstall.py:2839
 #: resources/mintinstall.glade.h:28
 msgid "Documentation"
-msgstr ""
+msgstr "Dokumentacija"
 
 #. TRANSLATORS: showing specific number of reviews in the list view and the header of the package details.
 #: usr/lib/linuxmint/mintinstall/mintinstall.py:2878
 #, python-format
 msgid "%d Review"
 msgid_plural "%d Reviews"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d apžvalga"
+msgstr[1] "%d apžvalgos"
+msgstr[2] "%d apžvalgų"
 
 #: usr/lib/linuxmint/mintinstall/mintinstall.py:2941
 #, python-format
@@ -366,6 +367,8 @@ msgid ""
 "Unable to communicate with servers. Check your Internet connection and try "
 "again."
 msgstr ""
+"Nepavyko susisiekti su serveriais. Patikrinkite interneto ryšį ir bandykite "
+"dar kartą."
 
 #: usr/lib/linuxmint/mintinstall/mintinstall.py:3029
 msgid "Installed"
@@ -437,19 +440,20 @@ msgstr "%(downloadSize)s atsiųsti, %(localSize)s atlaisvintos vietos diske"
 #: usr/lib/linuxmint/mintinstall/mintinstall.py:3105
 #, python-format
 msgid "%(downloadSize)s to download, %(localSize)s of disk space required"
-msgstr "%(downloadSize)s atsiųsti, %(localSize)s reikalaujamos vietos diske"
+msgstr ""
+"reikia atsisiųsti %(downloadSize)s; reikalauja vietos diske %(localSize)s"
 
 #: usr/lib/linuxmint/mintinstall/prefs.py:39
 msgid "General search options"
-msgstr ""
+msgstr "Bendros paieškos parinktys"
 
 #: usr/lib/linuxmint/mintinstall/prefs.py:41
 msgid "Search in packages summary (slower search)"
-msgstr ""
+msgstr "Ieškoti paketų santraukose (lėtesnė paieška)"
 
 #: usr/lib/linuxmint/mintinstall/prefs.py:43
 msgid "Search in packages description (even slower search)"
-msgstr ""
+msgstr "Ieškoti paketų aprašuose (dar lėtesnė paieška)"
 
 #: usr/lib/linuxmint/mintinstall/prefs.py:46
 msgid "Flatpaks"
@@ -457,23 +461,23 @@ msgstr "Flatpak paketai"
 
 #: usr/lib/linuxmint/mintinstall/prefs.py:49
 msgid "Show unverified Flatpaks (not recommended)"
-msgstr ""
+msgstr "Rodyti nepatikrintus Flatpak paketus (nerekomenduojama)"
 
 #: usr/lib/linuxmint/mintinstall/prefs.py:55
 msgid "List all types"
-msgstr ""
+msgstr "Išvardyti visus tipus"
 
 #: usr/lib/linuxmint/mintinstall/prefs.py:56
 msgid "Only list the Flatpak"
-msgstr ""
+msgstr "Išvardyti tik Flatpak paketą"
 
 #: usr/lib/linuxmint/mintinstall/prefs.py:57
 msgid "Only list the system package"
-msgstr ""
+msgstr "Išvardyti tik sistemos paketą"
 
 #: usr/lib/linuxmint/mintinstall/prefs.py:61
 msgid "When an app has multiple formats:"
-msgstr ""
+msgstr "Kai programa yra kelių formatų:"
 
 #: generate_desktop_files:25 generate_desktop_files:36
 msgid "Install new applications"
@@ -481,43 +485,51 @@ msgstr "Diegti naujas programas"
 
 #: resources/mintinstall.glade.h:1
 msgid "Unverified Flatpaks represent a huge security risk"
-msgstr ""
+msgstr "Nepatvirtinti Flatpak paketai kelia didelę saugumo riziką"
 
 #: resources/mintinstall.glade.h:2
 msgid ""
 "They are not officially approved by the developer of the application and "
 "could be maintained by anyone."
 msgstr ""
+"Jie nėra oficialiai patvirtinti programos plėtotojo ir gali būti prižiūrimi "
+"bet kokių pašalinių asmenų."
 
 #: resources/mintinstall.glade.h:3
 msgid ""
 "To avoid potential malware, it is strongly recommended not to use unverified "
 "Flatpaks."
 msgstr ""
+"Tam, kad išvengtumėte kenkėjiškos programinės įrangos, yra primygtinai "
+"rekomenduojama nenaudoti nepatikrintų Flatpak paketų."
 
 #: resources/mintinstall.glade.h:4
 msgid "Package types"
-msgstr ""
+msgstr "Paketo tipai"
 
 #: resources/mintinstall.glade.h:5
 msgid "System"
-msgstr ""
+msgstr "Sistemos"
 
 #: resources/mintinstall.glade.h:6
 msgid ""
 "System packages are managed by your Linux distribution and use shared "
 "libraries and resources."
 msgstr ""
+"Sistemos paketus tvarko jūsų naudojamas Linux platinamasis paketas ir "
+"naudoja bendrinamas bibliotekas bei išteklius."
 
 #: resources/mintinstall.glade.h:7
 msgid ""
 "They are safe, small and stable. They receive bug fixes and security updates "
 "but no newer versions."
 msgstr ""
+"Tokie paketai yra saugūs, mažo dydžio ir stabilūs. Jiems pateikiami klaidų "
+"pataisymai ir saugumo atnaujinimai, bet nepateikiamos naujos jų versijos."
 
 #: resources/mintinstall.glade.h:8
 msgid "Flatpak"
-msgstr ""
+msgstr "Flatpak"
 
 #: resources/mintinstall.glade.h:9
 msgid ""
@@ -525,6 +537,9 @@ msgid ""
 "from your Linux distribution. They usually provide the most up to date "
 "version."
 msgstr ""
+"Flatpak paketus tiesiogiai prižiūri ir atnaujina jų savininkai, kurių jūsų "
+"Linux platinamasis paketas niekaip nevaldo. Įprastai, Flatpak paketai "
+"pateikia naujausią programos versiją."
 
 #: resources/mintinstall.glade.h:10
 msgid ""
@@ -532,14 +547,17 @@ msgid ""
 "distribution, but by the Flatpak maintainer. It's essential you trust the "
 "maintainer before installing a Flatpak."
 msgstr ""
+"Jie užima daugiau vietos diske. Jūsų Linux platinamasis paketas niekaip "
+"negarantuoja jų saugumo, o vien tik Flatpak paketo prižiūrėtojas. Labai "
+"svarbu, kad, prieš įdiegdami Flatpak paketą, pasitikėtumėte jo prižiūrėtoju."
 
 #: resources/mintinstall.glade.h:11
 msgid "Loading, please wait"
-msgstr ""
+msgstr "Įkeliama, palaukite"
 
 #: resources/mintinstall.glade.h:12
 msgid "Generating cache, one moment"
-msgstr ""
+msgstr "Generuojamas podėlis, minutėlę"
 
 #: resources/mintinstall.glade.h:17
 msgid "Refresh"
@@ -547,7 +565,7 @@ msgstr "Įkelti iš naujo"
 
 #: resources/mintinstall.glade.h:18
 msgid "Unverified Flatpak"
-msgstr ""
+msgstr "Nepatikrintas Flatpak paketas"
 
 #: resources/mintinstall.glade.h:19
 msgid "Launch"
@@ -571,11 +589,11 @@ msgstr "Dydis:"
 
 #: resources/mintinstall.glade.h:25
 msgid "Branch:"
-msgstr ""
+msgstr "Šaka:"
 
 #: resources/mintinstall.glade.h:26
 msgid "Remote:"
-msgstr ""
+msgstr "Nuotolinė saugykla:"
 
 #: resources/mintinstall.glade.h:29
 msgid "Details"
@@ -587,7 +605,7 @@ msgstr "Apžvalgos"
 
 #: resources/mintinstall.glade.h:31
 msgid "Optional components"
-msgstr ""
+msgstr "Nebūtini komponentai"
 
 #: resources/mintinstall.glade.h:32
 msgid "Searching software repositories, one moment"
